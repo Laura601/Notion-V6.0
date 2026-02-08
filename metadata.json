@@ -1,0 +1,5 @@
+{
+  "name": "Home Inventory PWA 3.0",
+  "description": "A minimalist, Notion-style home item management application built with React and Dexie.js for offline-first capabilities.",
+  "requestFramePermissions": []
+}
